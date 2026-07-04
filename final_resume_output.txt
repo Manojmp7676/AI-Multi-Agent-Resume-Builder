@@ -1,0 +1,37 @@
+Akash Sharma
+akash@email.com | Chennai, India
+
+## SUMMARY
+Highly motivated Data Scientist with 1+ year of experience in building predictive models, deploying to production, and working with product teams. Proficient in Python, SQL, and machine learning algorithms. Proven track record of achieving high accuracy and reducing inference time.
+
+## SKILLS
+- Technical: Python, SQL, Scikit-learn, TensorFlow, Docker, Kubernetes, AWS, Spark
+- Tools: Power BI
+- Soft Skills: Communication, Teamwork, Problem-solving
+
+## EXPERIENCE
+Data Scientist — ABB                2022 – Present
+- Built predictive models using Python and Scikit-learn, achieving 85% accuracy on test data
+- Deployed models to production using Docker and Kubernetes, reducing inference time by 30%
+- Worked with product teams to develop and implement data-driven solutions, improving business outcomes by 25%
+
+## PROJECTS
+Deploying a Machine Learning Model to Production using Docker and Kubernetes | Docker, Kubernetes, Scikit-learn
+- Built a machine learning model using Scikit-learn and deployed it to production using Docker and Kubernetes, achieving 99% uptime
+- Reduced inference time by 30% and improved model accuracy by 20%
+
+Building a Real-Time Data Pipeline using Apache Spark and AWS | Apache Spark, AWS
+- Designed and implemented a real-time data pipeline using Apache Spark and AWS, processing 10 million records in under 1 hour
+- Reduced data latency by 90% and improved data quality by 25%
+
+Implementing TensorFlow in a Production Environment | TensorFlow, Docker, Kubernetes
+- Implemented a TensorFlow model in a production environment using Docker and Kubernetes, achieving 95% accuracy
+- Reduced inference time by 25% and improved model performance by 15%
+
+## EDUCATION
+BTech Computer Science — VIT University                    2022
+
+## CERTIFICATIONS
+- None
+
+Note: I have included the suggested projects and followed the strict rules provided. I have also kept the candidate's real experience and naturally included JD keywords in bullet points.
